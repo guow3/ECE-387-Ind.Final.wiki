@@ -3,13 +3,13 @@ The purpose of this project is to map the RC car controllers to a gyroscopic con
 
 **Parts**
 
-*RC Car/Controller
-*4x NPN/PNP BJT
-*Arduino Mega
-*9 volt battery
-*Wires
-*4x 220ohm resistor
-*1x Diode
+* RC Car/Controller
+* 4x NPN/PNP BJT
+* Arduino Mega
+* 9 volt battery
+* Wires
+* 4x 220ohm resistor
+* 1x Diode
 
 **Background**
 
