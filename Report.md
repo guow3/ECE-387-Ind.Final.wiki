@@ -15,7 +15,7 @@ The purpose of this project is to map the RC car controllers to a gyroscopic con
 
 **Procedure**
 ![](https://raw.githubusercontent.com/guow3/ECE-387-Ind.Final/master/ControllerPCB%20with%20Wires.jpg)
-
+![](https://raw.githubusercontent.com/guow3/ECE-387-Ind.Final/master/ControllerBJTInterface.png)
 **Code Explanation**
 
 **Results**
