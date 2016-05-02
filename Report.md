@@ -4,7 +4,7 @@ The purpose of this project is to map the RC car controllers to a gyroscopic con
 **Parts**
 
 * RC Car/Controller
-* 4x NPN/PNP BJT
+* 4x NPN/PNP BJT (Final Prototype 2x S8050 and 2x 2N3904)
 * Arduino Mega
 * 9 volt battery
 * Wires
@@ -28,6 +28,7 @@ The gyroscope used in this project is the, GY-521 MPU-6050. It features 3 axis g
 
 **Procedure**
 
+To star
 ![](https://raw.githubusercontent.com/guow3/ECE-387-Ind.Final/master/ControllerPCB%20with%20Wires.jpg)
 ![](https://raw.githubusercontent.com/guow3/ECE-387-Ind.Final/master/ControllerBJTInterface.png)
 ![](https://raw.githubusercontent.com/guow3/ECE-387-Ind.Final/master/FullSchematic.png)
