@@ -12,6 +12,7 @@ The purpose of this project is to map the RC car controllers to a gyroscopic con
 * 1x Diode
 
 **Background**
+Toy - The toy that I am modifying is called, Thunder Tumbler Radio Control 360 Degree Rally Car. It comes in two versions, with the only different being color and operating frequency. One operates at 27 MHZ (Red) and the other operates at 49 MHz (Black). The car is composed of two motors, two leds, eight BJT, one IC, and several surface mounted devices. It is powered by 6volts. The controller also has one IC with several surface mounted devices, power by 9v volt battery. The control mechanism on the controller is relatively simple. The left motor is control by the three metal prongs on the left and the right motor is control by the three metal prongs on the right. By making a connection between two of the pron 
 
 **Procedure**
 
