@@ -20,7 +20,9 @@ Toy - The toy that I am modifying is called, Thunder Tumbler Radio Control 360 D
 ![](https://raw.githubusercontent.com/guow3/ECE-387-Ind.Final/master/ControllerPCB_1.jpg)
 ![](https://raw.githubusercontent.com/guow3/ECE-387-Ind.Final/master/ControllerPCB_2.jpg)
 **Controller PCB pictures
-The gyroscope used in this project is the, GY-521 MPU-6050. It features 3 axis gyro and acceleration sensors.
+The gyroscope used in this project is the, GY-521 MPU-6050. It features 3 axis gyro and acceleration sensors. This module has 8 pins; SCL, SDA, XDA, XCL, ADO, INT, and two pins for power. Only four pins on this module is required for this project; VCC, GND,SCL, and SDA. VCC will only accept 3.3 volts, any higher could potentially damage the module. SCL and SDA are arduino specific. For the mega SDA is D20 and SCL is D21. 
+
+
 ![](https://raw.githubusercontent.com/guow3/ECE-387-Ind.Final/master/mpu-6050.jpg)
 
 
