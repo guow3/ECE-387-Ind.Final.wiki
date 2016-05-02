@@ -1,5 +1,5 @@
 **Introduction**
-The purpose of this project is to map the RC car controllers to a gyroscopic controller. To do this I interfaced BJTs with the RC car controller. Then I used the Arduino mega to control the BJT's base current. Next I interfaced a gyroscope with the Arduino.
+The purpose of this project is to map the RC car controllers to a gyroscopic controller. To do this I interfaced BJTs with the RC car controller. Then I used the Arduino mega to control the BJT's base current. Next I interfaced a gyroscope with the Arduino. With the completion of this project I will be able to control the RC car by tilting the controller.
 
 **Parts**
 
