@@ -28,11 +28,15 @@ The gyroscope used in this project is the, GY-521 MPU-6050. It features three ax
 
 **Procedure**
 
-I started my project by soldering nine wires onto the controller. Six of these wires are used to control the RC car. The other three are VCC, switch VCC and GND. VCC and GND are connected to the 9 volt battery. Switch VCC is connected to the arduino's Vin. I also placed a diode between switch VCC and Vin to prevent reverse voltage polarity. Next, I began to construct the BJT controller circuit. I started by measuring the voltage and current across the metal prongs.
+I started my project by soldering nine wires onto the controller. Six of these wires are used to control the RC car. The other three are VCC, switch VCC and GND. VCC and GND are connected to the 9 volt battery. Switch VCC is connected to the arduino's Vin. I also placed a diode between switch VCC and Vin to prevent reverse voltage polarity. Next, I began to construct the BJT controller circuit. I started by measuring the voltage and current across the metal prongs. Then, I found suitable BJTs to be used to interface with the RC controller. The top and bottom prongs are connected to the collector when interfacing with NPN. If the BJT is an PNP type the top and bottom prongs are connected with the emitter. (**NOTE** In the final prototype I manage to acquire two more NPN transistor, these replaced the PNP used in the circuit below.) The base of the transistors are connected in series with a 220 ohms resistor that is connected to the arduino's diigtal output. 
 ![](https://raw.githubusercontent.com/guow3/ECE-387-Ind.Final/master/ControllerPCB%20with%20Wires.jpg)
+**RC Controller with Soldered wires**
 ![](https://raw.githubusercontent.com/guow3/ECE-387-Ind.Final/master/ControllerBJTInterface.png)
+**BJT Interface schematic**
 ![](https://raw.githubusercontent.com/guow3/ECE-387-Ind.Final/master/FullSchematic.png)
+**Complete Schematic**
 ![](https://raw.githubusercontent.com/guow3/ECE-387-Ind.Final/master/Prototype.jpg)
+**Final Prototype**
 
 
 **Code Explanation**
