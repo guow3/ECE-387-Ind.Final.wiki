@@ -53,7 +53,7 @@ I started my project by soldering nine wires onto the controller. Six of these w
 **Code Explanation**
 The I used for the controller can be explained with the state machine depicted below: 
 ![](https://raw.githubusercontent.com/guow3/ECE-387-Ind.Final/master/state.png)
-To make this state machine easier to understand, think of the background as the Cartesian plane.
+To make this state machine easier to understand, think of the background as the Cartesian plane. gx and gy are degree moved in there respective axis. 
 
 **Results**
 
