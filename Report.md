@@ -51,12 +51,14 @@ I started my project by soldering nine wires onto the controller. Six of these w
 
 
 **Code Explanation**
-
+The I used for the controller can be explained with the state machine depicted below: 
 ![](https://raw.githubusercontent.com/guow3/ECE-387-Ind.Final/master/state.png)
+To make this state machine easier to understand, think of the background as the Cartesian plane/
 
 **Results**
 
 **References**
+
 [1]http://www.i2cdevlib.com/forums/topic/4-understanding-raw-values-of-accelerometer-and-gyrometer/
 [2]http://electronics.stackexchange.com/questions/39714/how-to-read-a-gyro-accelerometer
 [3]http://playground.arduino.cc/uploads/Main/mpu-6050.jpg
