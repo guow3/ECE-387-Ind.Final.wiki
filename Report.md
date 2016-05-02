@@ -21,6 +21,6 @@ The purpose of this project is to map the RC car controllers to a gyroscopic con
 
 **Code Explanation**
 
-![](https://raw.githubusercontent.com/guow3/ECE-387-Ind.Final/master/Statemachione.png)
+![](https://raw.githubusercontent.com/guow3/ECE-387-Ind.Final/master/state.png)
 
 **Results**
