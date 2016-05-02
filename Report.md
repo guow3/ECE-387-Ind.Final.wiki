@@ -21,7 +21,7 @@ Toy - The toy that I am modifying is called, Thunder Tumbler Radio Control 360 D
 ![](https://raw.githubusercontent.com/guow3/ECE-387-Ind.Final/master/ControllerPCB_2.jpg)
 **Controller PCB pictures
 The gyroscope used in this project is the, GY-521 MPU-6050. It features 3 axis gyro and acceleration sensors.
-
+![](https://raw.githubusercontent.com/guow3/ECE-387-Ind.Final/master/mpu-6050.jpg)
 
 
 **Procedure**
@@ -39,3 +39,6 @@ The gyroscope used in this project is the, GY-521 MPU-6050. It features 3 axis g
 **Results**
 
 **References**
+http://www.i2cdevlib.com/forums/topic/4-understanding-raw-values-of-accelerometer-and-gyrometer/
+http://electronics.stackexchange.com/questions/39714/how-to-read-a-gyro-accelerometer
+http://playground.arduino.cc/uploads/Main/mpu-6050.jpg
