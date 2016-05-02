@@ -5,4 +5,4 @@ For my ECE 387 final project I plan to modify a remote control car. By adding a 
 The controls on the car use mechanical switches. To interface the arduino with the remote controller I plan on using transistors to bridge the connection between the mechanical switches.
 
 Update 04/29/16
-Instead of doing the project above. I decide to go in a different direction. I will still use transistor to bridge the physical connection between the switches. Next, I will interface a gyroscope with the Arduino. The end goal is to control the RC car by tilting. Only five commands will be integrated through tilting; neutral, forward, backward, left and right. 
+Instead of doing the project above. I decide to go in a different direction. I will still use transistor to bridge the physical connection between the switches. Next, I will interface a gyroscope with the Arduino. The end goal is to control the RC car by tilting. Only seven commands will be integrated through tilting; neutral, forward, backward, forward left, forward right, backward left, and backward right. 
