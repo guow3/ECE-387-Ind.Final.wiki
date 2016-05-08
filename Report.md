@@ -59,6 +59,6 @@ To make this state machine easier to understand, think of the background as the 
 
 **References**
 
-[1]http://www.i2cdevlib.com/forums/topic/4-understanding-raw-values-of-accelerometer-and-gyrometer/
-[2]http://electronics.stackexchange.com/questions/39714/how-to-read-a-gyro-accelerometer
-[3]http://playground.arduino.cc/uploads/Main/mpu-6050.jpg
+[1]http://www.i2cdevlib.com/forums/topic/4-understanding-raw-values-of-accelerometer-and-gyrometer/  
+[2]http://electronics.stackexchange.com/questions/39714/how-to-read-a-gyro-accelerometer  
+[3]http://playground.arduino.cc/uploads/Main/mpu-6050.jpg  
