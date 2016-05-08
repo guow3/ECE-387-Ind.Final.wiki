@@ -18,41 +18,41 @@ Toy - The toy that I am modifying is called, Thunder Tumbler Radio Control 360 D
 
 **Car PCB pictures**
 
-![](https://raw.githubusercontent.com/guow3/ECE-387-Ind.Final/master/ControllerPCB_1.jpg)
-![](https://raw.githubusercontent.com/guow3/ECE-387-Ind.Final/master/ControllerPCB_2.jpg)
+![](https://raw.githubusercontent.com/guow3/ECE-387-Ind.Final/master/Pictures/ControllerPCB_1.jpg)
+![](https://raw.githubusercontent.com/guow3/ECE-387-Ind.Final/master/Pictures/ControllerPCB_2.jpg)
 
 **Controller PCB pictures**
 
 The gyroscope used in this project is the, GY-521 MPU-6050. It features three axis gyro and acceleration sensors. This module has eight pins; SCL, SDA, XDA, XCL, ADO, INT, and two pins for power. Only four pins on this module is required for this project; VCC, GND,SCL, and SDA. VCC will only accept 3.3 volts, any higher could potentially damage the module. SCL and SDA are arduino specific. For the mega SDA is D20 and SCL is D21. 
 
 
-![](https://raw.githubusercontent.com/guow3/ECE-387-Ind.Final/master/mpu-6050.jpg)
+![](https://raw.githubusercontent.com/guow3/ECE-387-Ind.Final/master/Pictures/mpu-6050.jpg)
 **Gyroscope [3]**
 
 **Procedure**
 
 I started my project by soldering nine wires onto the controller. Six of these wires are used to control the RC car. The other three are VCC, switch VCC and GND. VCC and GND are connected to the 9 volt battery. Switch VCC is connected to the arduino's Vin. I also placed a diode between switch VCC and Vin to prevent reverse voltage polarity. Next, I began to construct the BJT controller circuit. I started by measuring the voltage and current across the metal prongs. Then, I found suitable BJTs to be used to interface with the RC controller. The top and bottom prongs are connected to the collector when interfacing with NPN. If the BJT is an PNP type the top and bottom prongs are connected with the emitter. (**NOTE** In the final prototype I manage to acquire two more NPN transistor, these replaced the PNP used in the circuit below.) The base of the transistors are connected in series with a 220 ohms resistor that is connected to the arduino's digital output. Once these parts are assemble I started looking into operation of the Gyroscope. I used the Getting Started code in I2Cdevlib [1]. This code worked right away. The only adjustments I made were converting the raw data to practical and understandable data. This was done by multiplying the raw data by 1/131 [2]. Then I implemented a timing mechanism that recorded the amount of time that passed between each data sample. Multiplying this number with the raw data divided 131 will give us degrees in x, y, z.
 
-![](https://raw.githubusercontent.com/guow3/ECE-387-Ind.Final/master/ControllerPCB%20with%20Wires.jpg)
+![](https://raw.githubusercontent.com/guow3/ECE-387-Ind.Final/master/Pictures/ControllerPCB%20with%20Wires.jpg)
 
 **RC Controller with Soldered wires**
 
-![](https://raw.githubusercontent.com/guow3/ECE-387-Ind.Final/master/ControllerBJTInterface.png)
+![](https://raw.githubusercontent.com/guow3/ECE-387-Ind.Final/master/Pictures/ControllerBJTInterface.png)
 
 **BJT Interface schematic**
 
-![](https://raw.githubusercontent.com/guow3/ECE-387-Ind.Final/master/FullSchematic.png)
+![](https://raw.githubusercontent.com/guow3/ECE-387-Ind.Final/master/Pictures/FullSchematic.png)
 
 **Complete Schematic**
 
-![](https://raw.githubusercontent.com/guow3/ECE-387-Ind.Final/master/Prototype.jpg)
+![](https://raw.githubusercontent.com/guow3/ECE-387-Ind.Final/master/Pictures/Prototype.jpg)
 
 **Final Prototype**
 
 
 **Code Explanation**
 The I used for the controller can be explained with the state machine depicted below: 
-![](https://raw.githubusercontent.com/guow3/ECE-387-Ind.Final/master/state.png)
+![](https://raw.githubusercontent.com/guow3/ECE-387-Ind.Final/master/Pictures/state.png)
 To make this state machine easier to understand, think of the background as the Cartesian plane. gx and gy are degree moved in there respective axis. Threshold is a adjustable value used for calibration purposes.
 
 **Results**
