@@ -3,13 +3,15 @@ The purpose of this project is to map the RC car controllers to a gyroscopic con
 
 **Parts**
 
-* RC Car/Controller
-* 4x NPN/PNP BJT (Final Prototype 2x S8050 and 2x 2N3904)
-* Arduino Mega
-* 9 volt battery
-* Wires
-* 4x 220ohm resistor
-* 1x Diode
+* RC Car/Controller - $12.99 http://www.cvs.com/shop/household-grocery/gifts/gifts-for-kids/blue-hat-thunder-tumbler-radio-control-rally-car-prodid-458767  
+* 4x NPN/PNP BJT (Final Prototype 2x S8050 and 2x 2N3904) - 100x $2.20 http://www.amazon.com/uxcell%C2%AE-2N3904-Three-Through-Transistors/dp/B008IFYBWW/ref=sr_1_2?ie=UTF8&qid=1462684635&sr=8-2&keywords=npn  
+* Arduino Mega - $10 http://www.microcenter.com/product/431995/Arduino_Mega_2560  
+* 9 volt battery - 4x $8.15 http://www.amazon.com/Duracell-MN-1604-Pack-MN1604/dp/B004DE54AA/ref=sr_1_4_a_it?ie=UTF8&qid=1462684714&sr=8-4&keywords=9+volt  
+* Wires - 120x $8.99 http://www.amazon.com/Yueton-Multicolored-Female-Breadboard-Jumper/dp/B013DSZE8I/ref=sr_1_1?ie=UTF8&qid=1462684739&sr=8-1&keywords=wires+arduino  
+* 4x 220ohm resistor - 400x $10.88 http://www.amazon.com/E-Projects-EPC-103-Value-Resistor-Kit/dp/B00E9YQQSS/ref=sr_1_1?ie=UTF8&qid=1462684762&sr=8-1&keywords=resistors  
+* 1x Diode - 100x $2.50 http://www.amazon.com/100Pcs-Diode-1N4001-IN4001-DO-41/dp/B00UPSVH36/ref=sr_1_1?ie=UTF8&qid=1462684799&sr=8-1&keywords=diode  
+
+Total Cost - $55.71
 
 **Background**
 Toy - The toy that I am modifying is called, Thunder Tumbler Radio Control 360 Degree Rally Car. It comes in two versions, with the only difference being color and operating frequency. One operates at 27 MHZ (Red) and the other operates at 49 MHz (Black). The car is composed of two motors, two leds, eight BJT, one IC, and several surface mounted devices. It is powered by 6 volts. The controller also has one IC with several surface mounted devices, power by 9v volt battery. The control mechanism on the controller is relatively simple. The left motor is control by the three metal prongs on the left and the right motor is control by the three metal prongs on the right. By making a connection between two metal prongs on the side same will result in a control signal being sent from the controller to the car. A connection between the top and middle prong will result in the car's motor moving forward. A connection between the bottom and middle prong will results in the car's motor moving backwards. The PCB on the car does not have an H-Bridge IC. Instead eight BJT, four NPN and four PNP, are use to control the motors.
@@ -31,7 +33,7 @@ The gyroscope used in this project is the, GY-521 MPU-6050. It features three ax
 
 **Procedure**
 
-I started my project by soldering nine wires onto the controller. Six of these wires are used to control the RC car. The other three are VCC, switch VCC and GND. VCC and GND are connected to the 9 volt battery. Switch VCC is connected to the arduino's Vin. I also placed a diode between switch VCC and Vin to prevent reverse voltage polarity. Next, I began to construct the BJT controller circuit. I started by measuring the voltage and current across the metal prongs. Then, I found suitable BJTs to be used to interface with the RC controller. I used two BJTs to control each motor. The BJTs are wire together so that the emitters are common. To interface this layout with the RC control, I wire the top and bottom prongs to the collector and the middle prong to the emitter when interfacing with NPN. If the BJTs is an PNP type this wiring is just flipped around. (**NOTE** In the final prototype I manage to acquire two more NPN transistor, these replaced the PNP used in the circuit below.) The base of the transistors are connected in series with a 220 ohms resistor that is connected to the arduino's digital output. Once these parts are assemble I started looking into operation of the Gyroscope. I used the Getting Started code in I2Cdevlib [1]. This code worked right away. The only adjustments I made were converting the raw data to practical and understandable data. This was done by multiplying the raw data by the sensitivity factor, which is 1/131 [2]. Then I added a 10ms delay. The raw data multiplied by the sensitivity factor gives the me unit degrees/sec. By multiplying this name again with 10ms I am able to obtain degrees in the x, y, z positions.
+I started my project by soldering nine wires onto the controller. Six of these wires are used to control the RC car. The other three are VCC, switch VCC and GND. VCC and GND are connected to the 9 volt battery. Switch VCC is connected to the arduino's Vin. I also placed a diode between switch VCC and Vin to prevent reverse voltage polarity. Next, I began to construct the BJT controller circuit. I started by measuring the voltage and current across the metal prongs. Then, I found suitable BJTs to be used to interface with the RC controller. I used two BJTs to control each motor. The BJTs are wire together so that the emitters are common. To interface this layout with the RC control, I wire the top and bottom prongs to the collector and the middle prong to the emitter when interfacing with NPN. If the BJTs is an PNP type this wiring is just flipped around. (**NOTE** In the final prototype I manage to acquire two more NPN transistor, these replaced the PNP used in the circuit below.) The base of the transistors are connected in series with a 220 ohms resistor that is connected to the arduino's digital output. Once these parts are assemble I started looking into operation of the Gyroscope. I used the Getting Started code in I2Cdevlib [1]. This code worked right away. The only adjustments I made were converting the raw data to practical and understandable data. This was done by multiplying the raw data by the sensitivity factor, which is 1/131 [2]. Then I added a 10ms delay. The raw data multiplied by the sensitivity factor gives the me unit degrees/sec. By multiplying this again with 10ms I am able to obtain degrees in the x, y, z positions.
 ![](https://raw.githubusercontent.com/guow3/ECE-387-Ind.Final/master/Pictures/ControllerPCB%20with%20Wires.jpg)
 
 **RC Controller with Soldered wires**
@@ -55,6 +57,8 @@ The I used for the controller can be explained with the state machine depicted b
 To make this state machine easier to understand, think of the background as the Cartesian plane. gx and gy are degree moved in there respective axis. Threshold is a adjustable value used for calibration purposes.
 
 **Results**
+
+With the completion of this project I manage to create I Gyroscope Remote Controlled RC Car.
 
 **References**
 
