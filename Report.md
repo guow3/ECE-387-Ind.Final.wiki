@@ -54,7 +54,7 @@ I started my project by soldering nine wires onto the controller. Six of these w
 **Code Explanation**
 The I used for the controller can be explained with the state machine depicted below: 
 ![](https://raw.githubusercontent.com/guow3/ECE-387-Ind.Final/master/Pictures/state.png)
-To make this state machine easier to understand, think of the background as the Cartesian plane. gx and gy are degree moved in there respective axis. Threshold is a adjustable value used for calibration purposes.
+To make this state machine easier to understand, think of the background as the Cartesian plane. gx and gy are degree moved in there respective axis. Threshold is a adjustable value used for calibration purposes. There are seven state used in this state machine. Each state represents neutral or a direction the RC car can move. The corresponding directions are: forward, backward, forward-left, forward-right, backward-left, backward-right. Adding neutral there are seven possible states the RC car can be in. In the code I am interpreting these states as, which motor and clockwise or counter-clockwise. These are not the direction that the RC car will ultimately move. Each state
 
 **Results**
 
