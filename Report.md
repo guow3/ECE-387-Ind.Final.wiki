@@ -58,14 +58,18 @@ To make this state machine easier to understand, think of the background as the 
 
 **Results**
 
-With the completion of this project I manage to create a Gyroscope Remote Controlled RC Car. The car that was the result of this project operated within my exceptions. I exceptions some errors due to realistic factors such as friction and logic. Here are some of the problems with the Gyroscope Remote Controlled RC Car:
+With the completion of this project I manage to create a Gyroscope Remote Controlled RC Car. The car that was the result of this project operated within my exceptions. I exceptions some errors due to realistic factors such as friction and logic. Here are some of the problems with the Gyroscope Remote Controlled RC Car:   
 1. Battery drain quicker - the motors are spin at full speed when turned on, there is no medium speed input.  
-2. Range decreased - Swinging the controller around placed a lot strain on the antenna. Soldering the antenna back on had an effect on the range.   
+2. Range decreased - Swinging the controller around placed a lot strain on the antenna, which broke off eventually. Soldering the antenna back on had an effect on the range.   
 3. Transition between left and right is a bit challenging.***    
 4. Hard to achieve neutral state (Hard to stop the car).***     
 5. Controlling the RC car is challenging due to inverted controls and state machine algorithm.     
 ***Mention in Demo         
+[Demo Video](https://drive.google.com/a/miamioh.edu/file/d/0B-qc2k3ZEcPuMTJ0TER2SVllU2c/view?usp=sharing)
 
+**Conclusion**   
+
+With the completion of this project I realize how simple it is to modify toys. Given more time, I could of added so much more. I can start by fixing the problems in the results above. The first problem is a bit clearly a battery capacity issue. However, one thing I can do on my end is to reduce the speed of the motor. I can do this sending PWM signals. The duty cycle of the PWM can be determine by a pot. I have not this idea but it is something I can explore. The second problem is range, which I can fixed obtaining a better antenna of extend the current antenna on both the car and controller. The third problem I can address by calibrating the code's threshold or changing the delay between each gyroscope sample. By changing delay between each 
 
 **References**
 
