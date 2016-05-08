@@ -59,12 +59,12 @@ To make this state machine easier to understand, think of the background as the 
 **Results**
 
 With the completion of this project I manage to create a Gyroscope Remote Controlled RC Car. The car that was the result of this project operated within my exceptions. I exceptions some errors due to realistic factors such as friction and logic. Here are some of the problems with the Gyroscope Remote Controlled RC Car:
-1. Battery drain quicker - the motors are spin at full speed when turned on, there is no medium speed input.
-2. Range decreased - Swinging the controller around placed a lot strain on the antenna. Soldering the antenna back on had an effect on the range. 
-3. Transition between left and right is a bit challenging.*** 
-4. Hard to achieve neutral state (Hard to stop the car).***  
-5. Controlling the RC car is challenging due to inverted controls and state machine algorithm.  
-***Mention in Demo      
+1. Battery drain quicker - the motors are spin at full speed when turned on, there is no medium speed input.  
+2. Range decreased - Swinging the controller around placed a lot strain on the antenna. Soldering the antenna back on had an effect on the range.   
+3. Transition between left and right is a bit challenging.***    
+4. Hard to achieve neutral state (Hard to stop the car).***     
+5. Controlling the RC car is challenging due to inverted controls and state machine algorithm.     
+***Mention in Demo         
 
 
 **References**
